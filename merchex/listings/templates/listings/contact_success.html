@@ -1,0 +1,22 @@
+{% extends 'listings/base.html' %}
+
+{% block content %}
+<div class="bg-green-500 text-white text-center p-8 rounded-lg shadow-lg m-10">
+    <h2 class="text-3xl font-bold mb-4">Merci !</h2>
+    <p class="text-lg mb-4">Votre message a bien été envoyé ✅</p>
+    <p>Vous allez être redirigé vers la page d'accueil dans <strong>10 secondes</strong>...</p>
+
+    <p class="mt-4">
+        <a href="/" class="underline text-white hover:text-gray-200">
+            Revenir à l'accueil maintenant
+        </a>
+    </p>
+</div>
+
+<script>
+  // Redirection automatique vers la page d'accueil après 10 secondes
+  setTimeout(() => {
+    window.location.href = "/";
+  }, 10000);
+</script>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'listings/base.html' %}
+
+{% block content %}
+<h1 class="text-4xl font-bold text-blue-600">Nos Groupes (données uniques)</h1>
+
+<ul>
+  {% for band in bands %}
+  <li>
+    <a href="{% url 'band-detail' band.id %}">{{ band.name }}</a>
+    - <a href="{% url 'band-update' band.id %}">[modifier]</a>
+  </li>
+  {% endfor %}
+</ul>
+
+<a href="{% url 'band-create' %}" class="text-center border-2 bg-amber-600"
+  >Créer un nouveau groupe</a
+>
+
+{% endblock %}

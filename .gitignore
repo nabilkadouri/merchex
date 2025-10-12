@@ -1,0 +1,34 @@
+# ----------------------------------
+# Fichiers et dossiers Python
+# ----------------------------------
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Environnements virtuels (très important !)
+venv/
+env/
+.venv/
+.env/
+
+# Fichiers de log, cache, et spécifiques au système d'exploitation
+.DS_Store # macOS
+*~
+.idea/ # PyCharm / IntelliJ
+.vscode/ # VS Code
+
+# ----------------------------------
+# Fichiers et dossiers Django/Projet
+# ----------------------------------
+
+# Base de données SQLite de développement
+db.sqlite3
+
+# Dossiers pour les fichiers statiques (collectstatic)
+/static_root/
+/media/
+
+# Fichiers de configuration sensibles
+# (Si vous ne les gérez pas via des variables d'environnement)
+settings_local.py

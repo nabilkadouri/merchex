@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}Mon Site Django{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/dist/styles.css' %}" />
+  </head>
+  <body>
+    <header class="bg-gray-800 shadow-md ">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+            
+            <div class="flex space-x-6 text-lg">
+                <a href="/" 
+                   class="text-white hover:text-indigo-400 transition duration-200 font-semibold">
+                    Accueil
+                </a>
+                <a href="/bands/" 
+                   class="text-white hover:text-indigo-400 transition duration-200">
+                    Groupes
+                </a>
+                <a href="/listings/" 
+                   class="text-white hover:text-indigo-400 transition duration-200">
+                    Produits
+                </a>
+                <a href="/contact-us/" 
+                   class="text-white hover:text-indigo-400 transition duration-200">
+                    Contact
+                </a>
+            </div>
+            
+            <div class="text-lg">
+                <a href="/admin/" 
+                   class="text-indigo-400 hover:text-indigo-300 transition duration-200 font-bold border border-indigo-400 px-3 py-1 rounded-md">
+                    Admin
+                </a>
+            </div>
+            
+        </nav>
+    </header>
+
+    <main>{% block content %} {% endblock %}</main>
+
+    <footer>
+      <p>© 2025 Mon Projet Merchex</p>
+    </footer>
+  </body>
+</html>
